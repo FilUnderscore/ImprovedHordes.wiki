@@ -1,5 +1,4 @@
 To change settings for the Improved Hordes 7 Days to Die Mod, open the file `settings.xml` in the mod's `Config/ImprovedHordes` folder. Changes are applied on game restart.
-
 # List of Settings
 ### max_alive_per_horde_player
 This setting determines how many horde zombies are alive at any given time per player (per player group). A player group is defined by both the wandering horde `horde_player_group_dist` and scout horde `chunk_radius` settings, see both below.
