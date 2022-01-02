@@ -1,4 +1,3 @@
-# Settings
 To change settings for the Improved Hordes 7 Days to Die Mod, open the file `settings.xml` in the mod's `Config/ImprovedHordes` folder.
 
 # List of Settings
