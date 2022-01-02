@@ -2,12 +2,12 @@ To change settings for the Improved Hordes 7 Days to Die Mod, open the file `set
 
 # List of Settings
 ### max_alive_per_horde_player
-This setting allows you to change how many horde zombies are alive at any given time per player group (a player group is defined by both the wandering horde `horde_player_group_dist` and scout horde `chunk_radius` settings, see both below.)
+This setting determines how many horde zombies are alive at any given time per player group (a player group is defined by both the wandering horde `horde_player_group_dist` and scout horde `chunk_radius` settings, see both below.)
 
 The default setting is `8`.
 ## Wandering Hordes
 ### horde_player_group_dist
-This setting allows you to change how close players have to be to be automatically sorted into a player horde group. A player horde group functions similarly to a party, however the average position of the players and their gamestage (the group gamestage is calculated similarly to the party gamestage) is used to calculate horde spawn positions & horde difficulty.
+This setting determines how close players have to be to be automatically sorted into a player horde group. A player horde group functions similarly to a party, however the average position of the players and their gamestage (the group gamestage is calculated similarly to the party gamestage) is used to calculate horde spawn positions & horde difficulty.
 
 The default setting is `400`m.
 ## Wandering Horde Schedule
