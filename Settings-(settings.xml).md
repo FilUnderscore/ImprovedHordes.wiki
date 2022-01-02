@@ -1,0 +1,49 @@
+# Settings
+To change settings for the Improved Hordes 7 Days to Die Mod, open the file `settings.xml` in the mod's `Config/ImprovedHordes` folder.
+
+# List of Settings
+### max_alive_per_horde_player
+This setting allows you to change how many horde zombies are alive at any given time per player group (a player group is defined by both the wandering horde `horde_player_group_dist` and scout horde `chunk_radius` settings, see both below.)
+
+The default setting is `8`.
+## Wandering Hordes
+### horde_player_group_dist
+This setting allows you to change how close players have to be to be automatically sorted into a player horde group. A player horde group functions similarly to a party, however the average position of the players and their gamestage (the group gamestage is calculated similarly to the party gamestage) is used to calculate horde spawn positions & horde difficulty.
+
+The default setting is `400`m.
+## Wandering Horde Schedule
+### days_per_wandering_week
+This setting determines how long a week in the schedule is.
+
+The default setting is `7` days.
+### hrs_in_week_to_first_occurrence
+This setting determines the length of time (in in-game hours) required to pass after the schedule is reset, before wandering hordes can start spawning.
+
+The default setting is `0` hours.
+### hrs_in_week_for_last_occurrence_max
+This setting determines the maximum length of time (in in-game hours) that the wandering horde schedule is allowed to schedule hordes in. This period of time is between both the `hrs_in_week_to_first_occurrence` and `hrs_in_week_for_last_occurrence_max` settings.
+
+The default setting is `156` hours or `Day 7 12:00 pm`.
+### min_occurrences
+This setting determines the minimum number of occurrences allowed to be scheduled in the wandering horde schedule.
+
+The default setting is `6`.
+
+**Note:** Depending on the length of the schedule, the minimum is not 100% guaranteed and the game log will tell you how many possible occurrences were scheduled in the time available during the scheduled week.
+### max_occurrences
+This setting determines the maximum number of occurrences allowed to be scheduled in the wandering horde schedule.
+
+The default setting is `8`.
+### feral_horde_chance
+This setting determines the random chance that a wandering horde is scheduled as a feral horde. A feral wandering horde is a wandering horde that approaches the center of your player horde group's location and roams around for some time.
+
+The default setting is `0.5` or `50`%.
+## Scout Hordes
+### chunk_radius
+This setting determines the radial area in chunks that scouts can detect heat map events and are notified to their location. Additionally, this setting also groups players near heat maps for a more balanced difficulty spawned scout zombie horde.
+
+The default setting is `4` chunks.
+### feral_horde_chance_multiplier
+This setting determines the random chance multiplier of a scout horde being spawned as feral. Feral scout hordes require the scouts to be left alone until they wander off and despawn, or else zombie hordes will come knocking on your front door.
+
+The default setting is `1.0` or `100`% which scales the difficulty from a 0% chance to a 75% chance at gamestage 540 and above.
