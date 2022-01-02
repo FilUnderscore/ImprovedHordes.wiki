@@ -37,7 +37,7 @@ The default setting is `8`.
 ### feral_horde_chance
 This setting determines the random chance that a wandering horde is scheduled as a feral horde. A feral wandering horde is a wandering horde that approaches the center of your player horde group's location and roams around for some time.
 
-The default setting is `0.5` or `50`%.
+The default setting is `0.5` (50% chance).
 ## Scout Hordes
 ### chunk_radius
 This setting determines the radial area in chunks that scouts can detect heat map events and are notified to their location. Additionally, this setting also groups players near heat maps for a more balanced difficulty spawned scout zombie horde.
@@ -46,4 +46,4 @@ The default setting is `4` chunks.
 ### feral_horde_chance_multiplier
 This setting determines the random chance multiplier of a scout horde being spawned as feral. Feral scout hordes require the scouts to be left alone until they wander off and despawn, or else zombie hordes will come knocking on your front door.
 
-The default setting is `1.0` or `100`% which scales the difficulty from a 0% chance to a 75% chance at gamestage 540 and above.
+The default setting is `1.0` (1x multiplier) which scales the difficulty from a 0% chance to a 75% chance at gamestage 540 and above.
