@@ -11,6 +11,7 @@ This setting determines how close players have to be to be automatically sorted 
 
 The default setting is `400`m.
 ## Wandering Horde Schedule
+**Note:** Any changes made to the schedule will be applied the next time the blood moon ends, or if you type `improvedhordes wandering reset` in the in-game console. This will reset all the occurrences for the week however.
 ### days_per_wandering_week
 This setting determines how long a week in the schedule is.
 
