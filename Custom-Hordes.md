@@ -98,3 +98,27 @@ Lastly, let's look at the entity biome spawn limiter.
 `<entity biomes="pine_forest,burnt_forest" name="animalWolf" minCount="2" maxCount="6"/>`
 
 The `biomes` attribute tells the horde generator to only select this entity if the following conditions are met: if the biome id is either the `pine_forest` (Pine Forest) or `burnt_forest` (Burnt Forest). The biomes that we can choose from are the ones defined in the game's `biomes.xml` file. If the attribute is not specified then the default is all biomes.
+
+***
+
+So looking back at the original example, we can now deduce how the horde will be spawned if this horde group is selected.
+
+```
+<hordegroup name="Wolfs" weight="0.5" prefWeekDay="1,2,3,6" maxWeeklyOccurrences="1">			
+    <gs min="10" countIncPerGS="0.033">
+        <entity biomes="desert,snow" name="animalCoyote" minCount="1" maxCount="6"/>
+        <entity biomes="pine_forest,burnt_forest" name="animalWolf" minCount="2" maxCount="6"/>
+    </gs>
+			
+    <gs min="50" countIncPerGS="0.025">
+        <entity biomes="pine_forest,desert,wasteland,burnt_forest" name="animalDireWolf" minCount="1" maxCount="3"/>
+        <entity biomes="snow" name="animalMountainLion" minCount="1" maxCount="3"/>
+    </gs>
+</hordegroup>
+```
+
+This horde group has 1/2 a chance of spawning relative to other horde groups in the same horde type, most likely to spawn on days 1, 2, 3, or 6, and can only spawn once per week.
+
+If our game stage is 10 or above, and for every 30-31 game stages after 10 is how many extra wolves are spawned. If we are in the desert or snow biomes, 1 to 6 coyotes will be spawned, likewise if we are in the pine forest or burnt forest, 2 to 6 wolves will be spawned depending on our game stage.
+
+The same concept is applied to the dire wolves and mountain lions that spawn at game stage 50 and above.
