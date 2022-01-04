@@ -9,8 +9,6 @@ To begin creating/modifying hordes, open the `hordes.xml` file located in the mo
 
 `<horde type="scout">` - defines the list of scout zombie hordes that can be called by scouts in-game.
 
-`</hordes>` - closes of the `<hordes>` root tag.
-
 # Defining a new horde group
 A horde group is defined as a list of entities that can/will spawn depending on the settings given to them inside the horde group.
 
