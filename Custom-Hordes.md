@@ -31,6 +31,7 @@ We will now look at the layout of a horde group with an example of the Wolfs wan
 
 ***
 
+## Basics
 Let's simplify it to get a better understanding of how the basics work.
 ```
 <hordegroup name="Wolfs">
@@ -49,6 +50,8 @@ In this case we want between 2 to 6 wolves to spawn. Because we have not defined
 
 ***
 
+## Additional attributes
+
 We can now look at the other horde group attributes and see what they do.
 
 `<hordegroup name="Wolfs" weight="0.5" prefWeekDay="1,2,3,6" maxWeeklyOccurrences="1">`
@@ -63,7 +66,11 @@ We can now look at the other horde group attributes and see what they do.
 
 ***
 
+## Conditions
+
 Now we can choose to tell the game certain information when generating the horde group. We have two options, we can first of all tell the game to adjust the horde to the game stage by following certain conditions we specify. And we can also tell the game to spawn certain entities in certain biomes.
+
+### Game Stage
 
 Let's start with the game stage:
 
@@ -93,6 +100,8 @@ Let's now take a look at the additional attributes we can assign to the game sta
 
 ***
 
+### Biomes
+
 Lastly, let's look at the entity biome spawn limiter.
 
 `<entity biomes="pine_forest,burnt_forest" name="animalWolf" minCount="2" maxCount="6"/>`
@@ -100,6 +109,8 @@ Lastly, let's look at the entity biome spawn limiter.
 The `biomes` attribute tells the horde generator to only select this entity if the following conditions are met: if the biome id is either the `pine_forest` (Pine Forest) or `burnt_forest` (Burnt Forest). The biomes that we can choose from are the ones defined in the game's `biomes.xml` file. If the attribute is not specified then the default is all biomes.
 
 ***
+
+## Conclusion
 
 So looking back at the original example, we can now deduce how the horde will be spawned if this horde group is selected.
 
