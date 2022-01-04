@@ -2,9 +2,13 @@ To begin creating/modifying hordes, open the `hordes.xml` file located in the mo
 
 # Structure of the hordes.xml file
 `<hordes>` - root tag of the xml file, all hordes and their respective horde groups go between this tag and the enclosing `</hordes>` tag.
+
 `<horde type="wandering">` - defines the list of wandering hordes that can occur in-game.
+
 `<horde type="scouts">` - defines the list of scout hordes that can be spawned in-game.
+
 `<horde type="scout">` - defines the list of scout zombie hordes that can be called by scouts in-game.
+
 `</hordes>` - closes of the `<hordes>` root tag.
 
 # Defining a new horde group
