@@ -90,3 +90,11 @@ Let's now take a look at the additional attributes we can assign to the game sta
 `countDecPerPostGS` - this attribute determines how quickly the entity count will decrease. This uses the same calculation as the `countIncPerGS` attribute, however works in the opposite direction by decreasing the entity count (by 1 per every X game stages) until the calculated count hits 0, at which point no more entities will be spawned (similar to the `max` attribute).
 
 **Additional Note:** Game Stage conditions can be nested and will be evaluated in that order.
+
+***
+
+Lastly, let's look at the entity biome spawn limiter.
+
+`<entity biomes="pine_forest,burnt_forest" name="animalWolf" minCount="2" maxCount="6"/>`
+
+The `biomes` attribute tells the horde generator to only select this entity if the following conditions are met: if the biome id is either the `pine_forest` (Pine Forest) or `burnt_forest` (Burnt Forest). The biomes that we can choose from are the ones defined in the game's `biomes.xml` file. If the attribute is not specified then the default is all biomes.
