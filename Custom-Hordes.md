@@ -58,3 +58,35 @@ We can now look at the other horde group attributes and see what they do.
 `prefWeekDay` - this attribute determines the days in the wandering week in which the spawn chance of this horde group is the highest. The default is all days.
 
 `maxWeeklyOccurances` - this attribute determines how many times a horde group can occur per wandering week. The default is no limit.
+
+**Note:** These attributes are all optional and will default to their default values if unspecified.
+
+***
+
+Now we can choose to tell the game certain information when generating the horde group. We have two options, we can first of all tell the game to adjust the horde to the game stage by following certain conditions we specify. And we can also tell the game to spawn certain entities in certain biomes.
+
+Let's start with the game stage:
+
+```
+<gs min="10">
+    <entity name="animalWolf" minCount="2" maxCount="6"/>
+</gs>
+```
+
+We first define a game stage with the `<gs>` tag enclosed by the `</gs>` tag. In this example we have specified a minimum game stage of 10 using the `min` attribute.
+
+So now that we have done that, the game will now only consider spawning wolves if our game stage is 10 or higher. This means that if our game stage does not meet the criteria (i.e. is lower than 10), then wolves will not be spawned. This is applied to all the game stage conditions in the horde group, if none of them are met the horde group will not be considered and will be left out of the potential horde pool when a horde is spawned. Additionally, if no horde groups could meet the conditions set inside them, no horde will spawned.
+
+***
+
+Let's now take a look at the additional attributes we can assign to the game stage condition `<gs>` tag.
+
+`max` - this attribute determines the maximum game stage that after bypassing will no longer evaluate the game stage condition tag, meaning the entities specified within the `<gs>` and `</gs>` tags will no longer be considered.
+
+`countIncPerGS` - this attributes determines how many more entities will be spawned per game stage, this is calculated as `1/X` (1 per every X game stages). If this attribute is specified, the random count will no longer be generated, and this value will be used to determine the number of entities spawned depending on the game stage.
+
+`countDecGS` - this attribute determines the game stage at which the entity count will stop increasing, and begin to decrease after passing.
+
+`countDecPerPostGS` - this attribute determines how quickly the entity count will decrease. This uses the same calculation as the `countIncPerGS` attribute, however works in the opposite direction by decreasing the entity count (by 1 per every X game stages) until the calculated count hits 0, at which point no more entities will be spawned (similar to the `max` attribute).
+
+**Additional Note:** Game Stage conditions can be nested and will be evaluated in that order.
