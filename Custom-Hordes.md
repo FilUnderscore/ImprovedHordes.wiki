@@ -133,3 +133,9 @@ This horde group has 1/2 a chance of spawning relative to other horde groups in 
 If our game stage is 10 or above, and for every 30-31 game stages after 10 is how many extra wolves are spawned. If we are in the desert or snow biomes, 1 to 6 coyotes will be spawned, likewise if we are in the pine forest or burnt forest, 2 to 6 wolves will be spawned depending on our game stage.
 
 The same concept is applied to the dire wolves and mountain lions that spawn at game stage 50 and above.
+
+## Additional
+### Conditionals
+Conditionals are runtime evaluated expressions that allow you to have more dynamic hordes that rely on game-provided information in real-time.
+
+**Note:** Conditionals are not fully functional right now as some features may not work properly. This section will be updated with more information on how to utilize conditionals with horde spawning once they are fully working.
