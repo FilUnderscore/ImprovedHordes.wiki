@@ -29,6 +29,8 @@ We will now look at the layout of a horde group with an example of the Wolfs wan
 </hordegroup>
 ```
 
+***
+
 Let's simplify it to get a better understanding of how the basics work.
 ```
 <hordegroup name="Wolfs">
@@ -37,6 +39,22 @@ Let's simplify it to get a better understanding of how the basics work.
 ```
 
 `<hordegroup name="Wolfs">` defines the horde group and its name. 
-`<entity name="animalWolf" minCount="2" maxCount="6"/>` defines the entity with the name "animalWolf" as defined in the game's `entityclasses.xml` file. `minCount` determines the minimum number of entities to spawn (wolves in this case). `maxCount` determines the maximum number of wolves to spawn. In this case we want between 2 to 6 wolves to spawn. Because we have not defined any additional tags to tell the game
+`<entity name="animalWolf" minCount="2" maxCount="6"/>` defines the entity with the name "animalWolf" as defined in the game's `entityclasses.xml` file. 
 
-Page under construction...
+`minCount` determines the minimum number of entities to spawn (wolves in this case). 
+
+`maxCount` determines the maximum number of wolves to spawn. 
+
+In this case we want between 2 to 6 wolves to spawn. Because we have not defined any additional tags to tell the game how to handle any specific circumstances, a random amount of wolves between 2 and 6 will be spawned.
+
+***
+
+We can now look at the other horde group attributes and see what they do.
+
+`<hordegroup name="Wolfs" weight="0.5" prefWeekDay="1,2,3,6" maxWeeklyOccurrences="1">`
+
+`weight` - this attribute controls the likelihood of this horde group happening from all the other defined horde groups. If this attribute is not defined, the default weight will be set to 1.0.
+
+`prefWeekDay` - this attribute determines the days in the wandering week in which the spawn chance of this horde group is the highest. The default is all days.
+
+`maxWeeklyOccurances` - this attribute determines how many times a horde group can occur per wandering week. The default is no limit.
