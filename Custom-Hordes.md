@@ -61,9 +61,10 @@ We can now look at the other horde group attributes and see what they do.
 
 `prefWeekDay` - this attribute determines the days in the wandering week in which the spawn chance of this horde group is the highest. The default is all days.
 
-`maxWeeklyOccurances` - this attribute determines how many times a horde group can occur per wandering week. The default is no limit.
+`maxWeeklyOccurances` - this attribute determines how many times a horde group can occur per wandering week. The default is no limit. **(Only Affects Wandering Hordes)**
 
 **Note:** These attributes are all optional and will default to their default values if unspecified.
+
 ### Entity
 
 If we want to group hordes together, or pick randomly from an entity group, we need to use a different attribute in place of the `name` attribute.
