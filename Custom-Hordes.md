@@ -85,7 +85,7 @@ Additionally, we can also tell the horde spawner to decide whether or not to spa
 
 `<entity name="zombieScreamer" chance="0.1" minCount="1" maxCount="1"/>`
 
-**Note:** If the `chance` attribute is not specified, the entity will always be guaranteed.
+**Note:** If the `chance` attribute is not specified, the entity spawn will always be considered.
 
 ***
 
