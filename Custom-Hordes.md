@@ -51,6 +51,7 @@ In this case we want between 2 to 6 wolves to spawn. Because we have not defined
 ***
 
 ## Additional attributes
+### Horde Group
 
 We can now look at the other horde group attributes and see what they do.
 
@@ -63,6 +64,27 @@ We can now look at the other horde group attributes and see what they do.
 `maxWeeklyOccurances` - this attribute determines how many times a horde group can occur per wandering week. The default is no limit.
 
 **Note:** These attributes are all optional and will default to their default values if unspecified.
+### Entity
+
+If we want to group hordes together, or pick randomly from an entity group, we need to use a different attribute in place of the `name` attribute.
+
+We can make use of the `group` attribute like so to have the horde spawner pick randomly from a defined entity group from the game's `entitygroups.xml` file:
+
+`<entity group="ZombiesAll" minCount="3" maxCount="20"/>`
+
+We can also have the horde spawner pick a random horde group from a horde type previously defined by using the `horde` attribute like so:
+
+`<entity horde="scouts"/>`
+
+If we specify a `group` attribute along with the `horde` attribute, we can choose a specific horde group from within a certain horde type, for example:
+
+`<entity horde="scouts" group="SpiderScouts"/>`
+
+Additionally, we can also tell the horde spawner to decide whether or not to spawn the entity by using a `chance` attribute to determine the likelihood of the entity spawning, like so:
+
+`<entity name="zombieScreamer" chance="0.1" minCount="1" maxCount="1"/>`
+
+**Note:** If the `chance` attribute is not specified, the entity will always be guaranteed.
 
 ***
 
