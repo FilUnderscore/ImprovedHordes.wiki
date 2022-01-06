@@ -39,7 +39,8 @@ Let's simplify it to get a better understanding of how the basics work.
 </hordegroup>
 ```
 
-`<hordegroup name="Wolfs">` defines the horde group and its name. 
+`<hordegroup name="Wolfs">` defines the horde group and its name.
+
 `<entity name="animalWolf" minCount="2" maxCount="6"/>` defines the entity with the name "animalWolf" as defined in the game's `entityclasses.xml` file. 
 
 `minCount` determines the minimum number of entities to spawn (wolves in this case). 
