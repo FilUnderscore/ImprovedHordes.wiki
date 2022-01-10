@@ -15,7 +15,7 @@ A horde group is defined as a list of entities that can/will spawn depending on 
 ## Layout of a horde group
 
 We will now look at the layout of a horde group with an example of the Wolfs wandering horde group.
-```
+```xml
 <hordegroup name="Wolfs" weight="0.5" prefWeekDay="1,2,3,6" maxWeeklyOccurrences="1">			
     <gs min="10" countIncPerGS="0.033">
         <entity biomes="desert,snow" name="animalCoyote" minCount="1" maxCount="6"/>
@@ -33,7 +33,7 @@ We will now look at the layout of a horde group with an example of the Wolfs wan
 
 ## Basics
 Let's simplify it to get a better understanding of how the basics work.
-```
+```xml
 <hordegroup name="Wolfs">
     <entity name="animalWolf" minCount="2" maxCount="6"/>
 </hordegroup>
@@ -98,7 +98,7 @@ Now we can choose to tell the game certain information when generating the horde
 
 Let's start with the game stage:
 
-```
+```xml
 <gs min="10">
     <entity name="animalWolf" minCount="2" maxCount="6"/>
 </gs>
@@ -138,7 +138,7 @@ The `biomes` attribute tells the horde generator to only select this entity if t
 
 So looking back at the original example, we can now deduce how the horde will be spawned if this horde group is selected.
 
-```
+```xml
 <hordegroup name="Wolfs" weight="0.5" prefWeekDay="1,2,3,6" maxWeeklyOccurrences="1">			
     <gs min="10" countIncPerGS="0.033">
         <entity biomes="desert,snow" name="animalCoyote" minCount="1" maxCount="6"/>
