@@ -169,4 +169,4 @@ Conditionals are runtime evaluated expressions that allow you to have more dynam
 
 XPath can be used to provide integration between modlets and Improved Hordes. To begin integrating Improved Hordes with your modlet, create a folder titled `ImprovedHordes` in the `Config` directory of your modlet folder, and inside the `Config/ImprovedHordes` folder create `hordes.xml` file.
 
-Inside this new `hordes.xml` file, ensure you declare a root tag as with all other xpath edits, then you can make use of all the xpath syntax that the game uses for declaring/modifying horde groups.
+Inside this new `hordes.xml` file, ensure you declare a root node as with all other xpath edits, then you can make use of all the standard xpath syntax that the game supports for declaring/modifying horde groups.
