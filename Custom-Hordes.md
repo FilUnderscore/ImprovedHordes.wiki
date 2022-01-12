@@ -128,7 +128,7 @@ Let's now take a look at the additional attributes we can assign to the game sta
 
 `countDecGS` - this attribute determines the game stage at which the entity count will stop increasing, and begin to decrease after passing.
 
-`countDecPerPostGS` - this attribute determines how quickly the entity count will decrease. This uses the same calculation as the `countIncPerGS` attribute, however works in the opposite direction by decreasing the entity count (by 1 per every X game stages) until the calculated count hits 0, at which point no more entities will be spawned (similar to the `max` attribute). **Note:** If this attribute is not specified, it will automatically be calculated between the `max` game stage value and the `countDecGS` value (both must be defined). However, this will not work as intended if `max - countDecGS` <= 0.
+`countDecPerPostGS` - this attribute determines how quickly the entity count will decrease. This uses the same calculation as the `countIncPerGS` attribute, however works in the opposite direction by decreasing the entity count (by 1 per every X game stages) until the calculated count hits 0, at which point no more entities will be spawned (similar to the `max` attribute).
 
 **Additional Note:** Game Stage conditions can be nested and will be evaluated in that order.
 
