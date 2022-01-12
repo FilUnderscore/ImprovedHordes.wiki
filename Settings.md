@@ -47,3 +47,7 @@ The default setting is `4` chunks.
 This setting determines the random chance multiplier of a scout horde being spawned as feral. Feral scout hordes require the scouts to be left alone until they wander off and despawn, or else zombie hordes will come knocking on your front door.
 
 The default setting is `1.0` (1x multiplier) which scales the difficulty from a 0% chance to a 75% chance at gamestage 540 and above.
+### max_scout_hordes_active_per_player_group
+This setting determines the number of scout zombie hordes that can be active in any given area (defined by the `chunk_radius` setting). Scout zombie hordes are the zombie hordes summoned when a scout screams.
+
+The default setting is `3` hordes.
