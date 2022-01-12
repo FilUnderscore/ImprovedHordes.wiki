@@ -56,7 +56,9 @@ In this case we want between 2 to 6 wolves to spawn. Because we have not defined
 
 We can now look at the other horde group attributes and see what they do.
 
-`<hordegroup name="Wolfs" weight="0.5" prefWeekDay="1,2,3,6" maxWeeklyOccurrences="1">`
+```xml
+<hordegroup name="Wolfs" weight="0.5" prefWeekDay="1,2,3,6" maxWeeklyOccurrences="1">
+```
 
 `weight` - this attribute controls the likelihood of this horde group happening from all the other defined horde groups. If this attribute is not defined, the default weight will be set to 1.0.
 
@@ -72,19 +74,27 @@ If we want to group hordes together, or pick randomly from an entity group, we n
 
 We can make use of the `group` attribute like so to have the horde spawner pick randomly from a defined entity group from the game's `entitygroups.xml` file:
 
-`<entity group="ZombiesAll" minCount="3" maxCount="20"/>`
+```xml
+<entity group="ZombiesAll" minCount="3" maxCount="20"/>
+```
 
 We can also have the horde spawner pick a random horde group from a horde type previously defined by using the `horde` attribute like so:
 
-`<entity horde="scouts"/>`
+```xml
+<entity horde="scouts"/>
+```
 
 If we specify a `group` attribute along with the `horde` attribute, we can choose a specific horde group from within a certain horde type, for example:
 
-`<entity horde="scouts" group="SpiderScouts"/>`
+```xml
+<entity horde="scouts" group="SpiderScouts"/>
+```
 
 Additionally, we can also tell the horde spawner to decide whether or not to spawn the entity by using a `chance` attribute to determine the likelihood of the entity spawning, like so:
 
-`<entity name="zombieScreamer" chance="0.1" minCount="1" maxCount="1"/>`
+```xml
+<entity name="zombieScreamer" chance="0.1" minCount="1" maxCount="1"/>
+```
 
 **Note:** If the `chance` attribute is not specified, the entity spawn will always be considered.
 
@@ -126,11 +136,29 @@ Let's now take a look at the additional attributes we can assign to the game sta
 
 ### Biomes
 
-Lastly, let's look at the entity biome spawn limiter.
+Next, let's look at the entity biome spawn limiter.
 
-`<entity biomes="pine_forest,burnt_forest" name="animalWolf" minCount="2" maxCount="6"/>`
+```xml
+<entity biomes="pine_forest,burnt_forest" name="animalWolf" minCount="2" maxCount="6"/>
+```
 
 The `biomes` attribute tells the horde generator to only select this entity if the following conditions are met: if the biome id is either the `pine_forest` (Pine Forest) or `burnt_forest` (Burnt Forest). The biomes that we can choose from are the ones defined in the game's `biomes.xml` file. If the attribute is not specified then the default is all biomes.
+
+***
+
+### Time Of Day
+
+Lastly, let's look at the time of day spawn limiter.
+
+```xml
+<entity time="night" biomes="wasteland" group="ZombiesWastelandNight" minCount="3" maxCount="20"/>
+```
+
+The `time` attribute tells the horde generator to only select this entity if the following condition is met: if the time of day is night (from 22:00 to the following morning). 
+
+The currently available options are either: `day` or `night`. 
+
+If the `time` attribute is unspecified, the entity will be allowed to spawn at any time of the day (both day and night).
 
 ***
 
