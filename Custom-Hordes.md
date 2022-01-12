@@ -193,8 +193,6 @@ Conditionals are runtime evaluated expressions that allow you to have more dynam
 **Note:** Conditionals are not fully functional right now as some features may not work properly. This section will be updated with more information on how to utilize conditionals with horde spawning once they are fully working.
 
 ### XPath
-**Note:** XPath support will be available starting the release of `1.0.0-STABLE`.
-
 XPath can be used to provide integration between modlets and Improved Hordes. 
 
 To begin integrating Improved Hordes with your modlet, create a folder titled `ImprovedHordes` in the `Config` directory of your modlet, and inside your modlet's `Config/ImprovedHordes` folder create a new `hordes.xml` file.
