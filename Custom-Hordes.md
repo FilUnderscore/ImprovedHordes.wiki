@@ -119,7 +119,7 @@ We first define a game stage with the `<gs>` tag enclosed by the `</gs>` tag. In
 So now that we have done that, the game will now only consider spawning wolves if our game stage is 10 or higher. This means that if our game stage does not meet the criteria (i.e. is lower than 10), then wolves will not be spawned. This is applied to all the game stage conditions in the horde group, if none of them are met the horde group will not be considered and will be left out of the potential horde pool when a horde is spawned. Additionally, if no horde groups could meet the conditions set inside them, no horde will spawned.
 
 ***
-
+#### Additional Game Stage Attributes
 Let's now take a look at the additional attributes we can assign to the game stage condition `<gs>` tag.
 
 `max` - this attribute determines the maximum game stage that after bypassing will no longer evaluate the game stage condition tag, meaning the entities specified within the `<gs>` and `</gs>` tags will no longer be considered.
