@@ -102,7 +102,7 @@ Additionally, we can also tell the horde spawner to decide whether or not to spa
 
 ## Conditions
 
-Now we can choose to tell the game certain information when generating the horde group. We have two options, we can first of all tell the game to adjust the horde to the game stage by following certain conditions we specify. And we can also tell the game to spawn certain entities in certain biomes.
+Now we can choose to tell the game certain information when generating the horde group. We have two options, we can first of all tell the game to adjust the horde to the game stage by following certain conditions we specify. And we can also tell the game to spawn certain entities in certain biomes, and at certain times of the day.
 
 ### Game Stage
 
