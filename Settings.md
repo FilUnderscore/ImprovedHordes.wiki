@@ -24,7 +24,7 @@ The default setting is `0` hours.
 This setting determines the maximum length of time (in in-game hours) that the wandering horde schedule is allowed to schedule hordes in. This period of time is between both the `hrs_in_week_to_first_occurrence` and `hrs_in_week_for_last_occurrence_max` settings.
 
 The default setting is `156` hours (`Day 7 12:00 pm`).
-## min_hrs_between_occurrences
+### min_hrs_between_occurrences
 This setting determines the minimum amount of time (in in-game hours) between occurrences.
 
 The default setting is `6` hours.
