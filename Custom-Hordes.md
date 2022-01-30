@@ -198,3 +198,5 @@ XPath can be used to provide integration between modlets and Improved Hordes.
 To begin integrating Improved Hordes with your modlet, create a folder titled `ImprovedHordes` in the `Config` directory of your modlet, and inside your modlet's `Config/ImprovedHordes` folder create a new `hordes.xml` file.
 
 Inside your modlet's new `hordes.xml` file, ensure you declare a root node as with all other xpath edits, then you can make use of all the standard xpath syntax that the game supports for declaring/modifying horde groups.
+
+For examples of xpath modlet integration with Improved Hordes, see the [Improved Hordes Add-ons repository](https://github.com/FilUnderscore/ImprovedHordes-Addons).
