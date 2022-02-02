@@ -56,3 +56,8 @@ The default setting is `1.0` (1x multiplier) which scales the difficulty from a 
 This setting determines the number of scout zombie hordes that can be active in any given area (defined by the `chunk_radius` setting). Scout zombie hordes are the zombie hordes summoned when a scout screams.
 
 The default setting is `3` hordes.
+## Horde Generator
+### horde_per_player
+This setting determines whether the generated horde is bigger and longer by multiplying the initial count of zombies by the number of players in the group. This only works in groups of 2 or more.
+
+The default setting is `false`.
