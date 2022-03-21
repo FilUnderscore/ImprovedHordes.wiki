@@ -44,6 +44,12 @@ This setting determines the random chance that a wandering horde is scheduled as
 
 The default setting is `0.5` (50% chance).
 ## Scout Hordes
+### enabled
+This setting determines if the custom Improved Hordes scout hordes are used in place of the default vanilla scout hordes.
+
+**Note: This will not disable scout hordes in the game, to do this, set this setting to `true` and use the [No Screamer Scouts Add-on](https://github.com/FilUnderscore/ImprovedHordes-Addons/releases/latest/download/IH-NoScreamerScoutsAddon.zip).**
+
+The default setting is `true`.
 ### chunk_radius
 This setting determines the radial area in chunks that scouts can detect heat map events and are notified to their location. Additionally, this setting also groups players near heat maps for a more balanced difficulty spawned scout zombie horde.
 
