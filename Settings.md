@@ -47,7 +47,7 @@ The default setting is `0.5` (50% chance).
 ### enabled
 This setting determines if the custom Improved Hordes scout hordes are used in place of the default vanilla scout hordes.
 
-**Note: This will not disable scout hordes in the game, to do this, set this setting to `true` and use the [No Screamer Scouts Add-on](https://github.com/FilUnderscore/ImprovedHordes-Addons/releases/latest/download/IH-NoScreamerScoutsAddon.zip).**
+**Note: This will not disable scout hordes in the game, to do this, set this setting to `true` and use the [No Screamer Scouts Add-on](https://github.com/FilUnderscore/ImprovedHordes-Addons/releases/latest).**
 
 The default setting is `true`.
 ### chunk_radius
