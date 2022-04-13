@@ -54,10 +54,6 @@ The default setting is `true`.
 This setting determines the radial area in chunks that scouts can detect heat map events and are notified to their location. Additionally, this setting also groups players near heat maps for a more balanced difficulty spawned scout zombie horde.
 
 The default setting is `4` chunks.
-### feral_horde_chance_multiplier
-This setting determines the random chance multiplier of a scout horde being spawned as feral. Feral scout hordes require the scouts to be left alone until they wander off and despawn, or else zombie hordes will come knocking on your front door.
-
-The default setting is `1.0` (1x multiplier) which scales the difficulty from a 0% chance to a 75% chance at gamestage 540 and above.
 ### max_scout_hordes_active_per_player_group
 This setting determines the number of scout zombie hordes that can be active in any given area (defined by the `chunk_radius` setting). Scout zombie hordes are the zombie hordes summoned when a scout screams.
 
@@ -67,3 +63,24 @@ The default setting is `3` hordes.
 This setting determines whether the generated horde is bigger and longer by multiplying the initial count of zombies by the number of players in the group. This only works in groups of 2 or more.
 
 The default setting is `false`.
+## Heat Tracker
+### radius
+This setting determines the radius of area that maximum heat is applied to (100%). Also groups players in this squared radius for patrol horde difficulty.
+
+The default setting is `3` chunks.
+### hrs_before_full
+This setting determines the number of hours before the heatmap fills up by remaining in one area for a long time.
+
+The default setting is `168` hours.
+### hrs_before_decay
+This setting determines the number of hours before the heatmap can start to decay. The timer is reset if the area is revisited within the same day.
+
+The default setting is `24` hours.
+### hrs_to_fully_decay
+This setting determines the number of hours before the heatmap can fully decay. This amount of time scales depending on the amount of heat in an area.
+
+The default setting is `96` hours.
+### event_multiplier
+This setting determines the multiplier to multiply standard heatmap activities by.
+
+The default setting is `0.01` (1%).
