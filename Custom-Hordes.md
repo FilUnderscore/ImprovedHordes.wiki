@@ -173,9 +173,13 @@ Lastly, let's look at the POI tags spawn limiter.
 
 The `tags` attribute tells the horde generator to only select this entity if the following condition is met: if the POI tags set in the chunk are wilderness, as well as when there are no POI tags (by default).
 
-You can check what chunks have which POI tags by running `improvedhordes stats` in game and looking at the POI tags print-out.
+You can check what chunks have which POI tags by running `improvedhordes stats` in game and looking at the POI tags print-out. POI Tags for a chunk are influenced depending on the POIs nearby. 
+
+You can also check what POIs have which POI Tags by going into the `Config/Prefabs` folder in the game's install directory and checking the XML of the POIs, where the POI Tags are declared in the `Tags` property.
 
 If the `tags` attribute is unspecified, the entity will be allowed to spawn in any area (regardless of nearby POIs and the POI Tags set in an area).
+
+***
 
 ## Conclusion
 
