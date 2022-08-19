@@ -150,7 +150,7 @@ The `biomes` attribute tells the horde generator to only select this entity if t
 
 ### Time Of Day
 
-Lastly, let's look at the time of day spawn limiter.
+Next, let's look at the time of day spawn limiter.
 
 ```xml
 <entity time="night" biomes="wasteland" group="ZombiesWastelandNight" minCount="3" maxCount="20"/>
@@ -163,6 +163,19 @@ The currently available options are either: `day` or `night`.
 If the `time` attribute is unspecified, the entity will be allowed to spawn at any time of the day (both day and night).
 
 ***
+
+### POI Tags
+
+Lastly, let's look at the POI tags spawn limiter.
+```xml
+<entity biomes="desert,snow" tags="wilderness" name="animalCoyote" minCount="1" maxCount="6"/>
+```
+
+The `tags` attribute tells the horde generator to only select this entity if the following condition is met: if the POI tags set in the chunk are wilderness, as well as when there are no POI tags (by default).
+
+You can check what chunks have which POI tags by running `improvedhordes stats` in game and looking at the POI tags print-out.
+
+If the `tags` attribute is unspecified, the entity will be allowed to spawn in any area (regardless of nearby POIs and the POI Tags set in an area).
 
 ## Conclusion
 
