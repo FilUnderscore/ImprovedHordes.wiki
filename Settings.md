@@ -6,6 +6,10 @@ This setting determines how many horde zombies are alive at any given time per p
 
 The default setting is `10`.
 ## Wandering Hordes
+### enabled
+This setting determines whether custom wandering hordes are enabled. When disabled, the game uses the vanilla wandering horde system.
+
+The default setting is `true`.
 ### horde_player_group_dist
 This setting determines how close players have to be to be automatically sorted into a player horde group. A player horde group functions similarly to a party, however the average position of the players and their gamestage (the group gamestage is calculated similarly to the party gamestage) is used to calculate horde spawn positions & horde difficulty.
 
@@ -64,6 +68,10 @@ This setting determines whether the generated horde is bigger and longer by mult
 
 The default setting is `false`.
 ## Heat Tracker
+### enabled
+This setting determines whether the Heat Tracker feature for higher difficulty hordes in high heat areas, and patrol hordes, are active.
+
+The default setting is `true`.
 ### radius
 This setting determines the radius of area that maximum heat is applied to (100%). Also groups players in this squared radius for patrol horde difficulty.
 
@@ -84,3 +92,19 @@ The default setting is `96` hours.
 This setting determines the multiplier to multiply standard heatmap activities by.
 
 The default setting is `0.01` (1%).
+## Horde AI
+### sense_dist
+This setting determines the distance at which hordes can sense players nearby.
+
+The default setting is `80`m.
+### threshold
+This setting determines the threshold before players nearby (within the `sense_dist`) are sensed.
+
+The default setting is `20`.
+### advanced_settings
+#### wander_time
+This setting determines the number of ticks that horde entities will wander before moving on.
+
+**Note: This is a global setting and will affect the wander time of all hordes.**
+
+The default setting is `90` ticks.
