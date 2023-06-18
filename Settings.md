@@ -32,4 +32,4 @@ The default setting is `10` m.
 ### unloaded_merge_distance
 This setting determines the minimum distance between 2 or more hordes to merge when not loaded within view distance. Merging is not a guaranteed act however, and relies on random chance and whether the collective goals of all hordes nearby are aligned with one another.
 
-The default setting is `50` m.
+The default setting is `100` m.
