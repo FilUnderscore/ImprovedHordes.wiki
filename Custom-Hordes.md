@@ -98,7 +98,7 @@ Let's now take a look at the additional attributes we can assign to the game sta
 
 `max` - this attribute determines the maximum game stage that after bypassing will no longer evaluate the game stage condition tag, meaning the entities specified within the `<gs>` and `</gs>` tags will no longer be considered.
 
-`increaseEvery` - this attribute determines how many more entities will be spawned every X game stages. If this attribute is specified, the random count will no longer be generated, and this value will be used to determine the number of entities spawned depending on the game stage.
+`increaseEvery` - this attribute determines how many more entities will be spawned every X game stages. If this attribute is specified instead of `max`, the count will no longer be automatically calculated, and this value will be used to determine the number of entities spawned depending on the game stage.
 
 **Additional Note:** Game Stage conditions can be nested and will be evaluated in that order.
 
