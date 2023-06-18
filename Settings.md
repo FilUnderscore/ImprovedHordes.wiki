@@ -12,7 +12,7 @@ This setting determines the number of maximum threads to use for horde simulatio
 The default setting is `4` threads.
 
 ### max_cluster_threads
-This setting determines the number of maximum threads to use for updating loading horde clusters. Setting this number too high can cause stuttering.
+This setting determines the number of maximum threads to use for updating loaded horde clusters. Setting this number too high can cause stuttering.
 
 The default setting is `2` threads.
 ## World Spawn Limits
