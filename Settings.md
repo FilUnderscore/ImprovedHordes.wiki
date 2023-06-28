@@ -23,7 +23,7 @@ The default setting is `2.0`.
 ### max_world_density
 This setting determines the maximum horde density that can occupy the world at any given time (cumulative of all hordes in the world). The world will not be populated with anymore hordes after this number is reached.
 
-The default setting is `500.0`.
+The default setting is `350.0`.
 ### horde_biome_multiplier
 This setting determines the biome multiplier applied to horde spawning (densities and frequency). A higher number means more hordes per km^2 and denser hordes.
 
