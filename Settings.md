@@ -24,6 +24,10 @@ The default setting is `2.0`.
 This setting determines the maximum horde density that can occupy the world at any given time (cumulative of all hordes in the world). The world will not be populated with anymore hordes after this number is reached.
 
 The default setting is `500.0`.
+### horde_biome_multiplier
+This setting determines the biome multiplier applied to horde spawning (densities and frequency). A higher number means more hordes per km^2 and denser hordes.
+
+The default setting is `0.1`.
 ## Horde Merge Distances
 ### loaded_merge_distance
 This setting determines the minimum distance between 2 or more hordes to merge when loaded within view distance. Merging is not a guaranteed act however, and relies on random chance and whether the collective goals of all hordes nearby are aligned with one another.
@@ -33,3 +37,33 @@ The default setting is `10` m.
 This setting determines the minimum distance between 2 or more hordes to merge when not loaded within view distance. Merging is not a guaranteed act however, and relies on random chance and whether the collective goals of all hordes nearby are aligned with one another.
 
 The default setting is `50` m.
+## Horde Populator Settings
+### wandering_animal_wilderness_sparsity
+This setting determines the sparsity of wandering animal hordes (i.e. deer, boars, chicken, rabbits) in the wilderness. The number is a multiplier which represents how sparse (evenly dispersed) hordes should be from each other.
+
+The default setting is `64`.
+### wandering_animal_enemy_wilderness_sparsity
+This setting determines the sparsity of wandering animal enemy hordes (i.e. wolves, bears, vultures, etc.) in the wilderness.
+
+The default setting is `32`.
+### wandering_enemy_wilderness_sparsity
+This setting determines the sparsity of wandering enemy hordes (i.e. zombies) in the wilderness.
+
+The default setting is `32`.
+### wilderness_horde_repopulation_days
+This setting determines the number of days between location respawns in the wilderness for wandering hordes.
+
+The default setting is `7` days.
+### zone_horde_repopulation_days
+This setting determines the number of days between location respawns in the wilderness for zone wandering hordes (i.e. hordes that spawn in cities/towns).
+
+The default setting is `7` days.
+## Events
+### event_chunk_radius
+This setting determines the radius of chunks nearby that events will influence interest levels of temporarily (cumulatively until expiry).
+
+The default setting is `3` chunks.
+### event_interest_distance_multiplier
+This setting determines the multiplier for event interest distance calculations. A smaller value means that less events will be reported to hordes further away.
+
+The default setting is `0.5`.
