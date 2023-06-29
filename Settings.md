@@ -57,3 +57,8 @@ The default setting is `3` chunks.
 This setting determines the multiplier for event interest distance calculations. A smaller value means that less events will be reported to hordes further away.
 
 The default setting is `0.5`.
+## AI
+### ai_player_sensing
+This setting enables additional AI player sensing for spawned horde entities. Hordes will be able to sense you based on visibility as well as any sound you make.
+
+The default setting is `false`.
