@@ -51,7 +51,7 @@ This setting determines the number of days between location respawns in the wild
 
 The default setting is `7` days.
 ### zone_horde_repopulation_days
-This setting determines the number of days between location respawns in the wilderness for zone wandering hordes (i.e. hordes that spawn in cities/towns).
+This setting determines the number of days between location respawns for zone wandering hordes (i.e. hordes that spawn in cities/towns).
 
 The default setting is `7` days.
 ## Events
