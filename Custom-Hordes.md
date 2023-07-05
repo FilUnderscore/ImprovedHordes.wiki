@@ -55,10 +55,10 @@ In this case we want between 2 to 6 wolves to spawn. Because we have not defined
 We can now look at the other horde group attributes and see what they do.
 
 ```xml
-<group name="Wolves" chance="0.5">
+<group name="Wolves" weight="0.5">
 ```
 
-`chance` - this attribute controls the likelihood of this horde group happening from all the other defined horde groups. If this attribute is not defined, the default chance will be set to 1.0.
+`weight` - this attribute controls the likelihood of this horde group happening from all the other defined horde groups. If this attribute is not defined, the default chance will be set to 1.0.
 
 **Note:** These attributes are all optional and will default to their default values if unspecified.
 
@@ -137,7 +137,7 @@ If the `time` attribute is unspecified, the entity will be allowed to spawn at a
 So looking back at the original example, we can now deduce how the horde will be spawned if this horde group is selected.
 
 ```xml
-<group name="Wolves" chance="0.1">
+<group name="Wolves" weight="0.1">
     <entity biomes="desert,snow" name="animalCoyote" minCount="1" maxCount="2"/>
     <entity biomes="pine_forest,burnt_forest" name="animalWolf" minCount="2" maxCount="4"/>
 
