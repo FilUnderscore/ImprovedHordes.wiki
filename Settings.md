@@ -2,7 +2,9 @@ To change settings for the Improved Hordes 7 Days to Die Mod, open the file `set
 
 # List of Settings
 ### thread_tick_ms
-This setting determines the update rate for threads every second. Try increasing this value if you are experiencing performance issues, as the hordes will then update less frequently. A correction is applied after every update to ensure that the horde simulation system remains stable, so changes to this setting should have no noticeable effect on gameplay.
+This setting determines the update rate for threads every second. 
+
+Try increasing this value if you are experiencing performance issues, as the hordes will then update less frequently. A correction is applied after every update to ensure that the horde simulation system remains stable, so changes to this setting should have no noticeable effect on gameplay.
 
 The default setting is `100` milliseconds.
 
