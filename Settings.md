@@ -1,29 +1,54 @@
 To change settings for the Improved Hordes 7 Days to Die Mod, open the file `settings.xml` in the mod's `Config/ImprovedHordes` folder. Changes are applied on game restart.
 
 # List of Settings
+### thread_tick_ms
+This setting determines the update rate for threads every second. Try increasing this value if you are experiencing performance issues, as the hordes will then update less frequently. A correction is applied after every update to ensure that the horde simulation system remains stable, so changes to this setting should have no noticeable effect on gameplay.
+
+The default setting is `100` milliseconds.
+
 ### max_entities_spawned_per_player
-This setting determines how many horde zombies are alive at any given time per player (per player group). A player group is defined by the players within view distance of each other. To disable this setting and allow all entities within a horde to spawn at once, set to `-1`.
+This setting determines how many horde zombies are alive at any given time per player (per player group). 
+
+A player group is defined by the players within view distance of each other. To disable this setting and allow all entities within a horde to spawn at once, set to `-1`.
 
 The default setting is `16` entities.
+### max_hordes_spawned_per_player_group
+This setting determines how many hordes can be spawned at any one time for a player group.
+
+To calculate the max possible number of entities for a player group (given that both settings are greater than -1): `max_entities_spawned_per_player_group = max_hordes_spawned_per_player_group * max_entities_spawned_per_player`
+
+To allow any number of hordes to spawn for a player group, set to `-1`. Be warned however, some player groups may not get hordes spawning in while other groups have hordes alive if the world entity count caps out at the currently set MaxSpawnedZombies/MaxSpawnedAnimals game prefs while this setting is set to `-1`.
+
+The default setting is `3` hordes.
+### max_spawn_capacity_percent
+This setting determines the maximum percentage of the `MaxSpawnedZombies`/`MaxSpawnedAnimals` cap that can be occupied by horde-spawned entities.
+
+The default setting is `0.8` (80%).
 ## World Spawn Limits
 ### max_horde_density
-This setting determines the maximum horde density that a horde can have. Horde density is essentially a multiplier that is used on top of the counts defined in the `hordes.xml` file to determine the number of entities to spawn in a horde.
+This setting determines the maximum horde density that a horde can have. 
+
+Horde density is a multiplier that is used on top of the entity counts defined in the `hordes.xml` file to determine the maximum number of entities to spawn in a loaded horde.
 
 The default setting is `2.0`.
 ### density_per_km_squared
-This setting is used to determine the maximum horde density that can occupy the world at any given time (cumulative of all hordes in the world). The max world density is calculated as such: `density_per_km_squared * world_size_in_km^2`
+This setting is used to determine the maximum horde density that can occupy the world at any given time (cumulative of all hordes in the world). 
+
+The max world density is calculated as such: `max_world_density = density_per_km_squared * world_size_in_km^2`
 
 The world will not be populated with anymore hordes after the max world density number is reached.
 
 The default setting is `9.3`.
 ### horde_biome_multiplier
-This setting determines the biome multiplier applied to horde spawning (densities and frequency). A higher number means more hordes per km^2 and denser hordes.
+This setting determines the biome multiplier applied to horde spawning (densities and sparsity). A higher number means more hordes per km^2 and denser hordes.
 
 The default setting is `0.5`.
 ### horde_biome_curve_scale
-This setting determines the scaled biome multiplier applied to all biomes on top of the `horde_biome_multiplier` setting. This setting mainly affects the wasteland, not so much other biomes. A higher number means more hordes per km^2 and denser hordes.
+This setting determines the scaled biome multiplier applied to all biomes on top of the `horde_biome_multiplier` setting. 
 
-The default setting is `2.0`.
+This setting mainly affects the wasteland, not so much other biomes. A higher number means more hordes per km^2 and denser hordes.
+
+The default setting is `1.5`.
 ## Horde Merge Distances
 ### loaded_merge_distance
 This setting determines the minimum distance between 2 or more hordes to merge when loaded within view distance. Merging is not a guaranteed act however, and relies on random chance and whether the collective goals of all hordes nearby are aligned with one another.
