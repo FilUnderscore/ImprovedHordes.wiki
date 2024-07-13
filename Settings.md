@@ -8,11 +8,6 @@ Try increasing this value if you are experiencing performance issues, as the hor
 
 The default setting is `100` milliseconds.
 
-### silence_init_msg
-This setting determines whether mod version info appears in the chat (when set to `false`) or console (when set to `true`).
-
-The default setting is `false`.
-
 ### max_entities_spawned_per_player
 This setting determines how many horde zombies are alive at any given time per player (per player group). 
 
